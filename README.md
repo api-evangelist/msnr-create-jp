@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-MSNR Create is a Japanese AI‑powered creative platform offering tools to generate original music, LINE stickers, web apps, and Windows software. The official site showcases AI‑assisted music production, a blog with tutorials, and a serialized novel, highlighting the company’s focus on AI‑driven content creation for creators and developers.
+MSNR Create is a Japanese AI‑powered creative platform that enables creators and developers to produce original music, LINE stickers, web applications, and Windows software. The official site features AI‑assisted music production tools, a blog with tutorials and updates, a serialized novel, and showcases a variety of AI‑driven content creation services, emphasizing community engagement and innovative digital experiences.
 
 **Areas:** Company · AI · Music · Creative · Japan
 
@@ -72,7 +72,7 @@ MSNR Create is a Japanese AI‑powered creative platform offering tools to gener
 
 Everything profiled for MSNR Create is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/msnr-create-jp/](https://apis.io/providers/msnr-create-jp/)** — or go straight to one of the APIs or properties below.
 
-### APIs (18)
+### APIs (25)
 
 - [MSNR Create Adoption.php API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-adoption-php-api/) — The Adoption.php API from MSNR Create — 1 operation(s) for adoption.php.
 - [MSNR Create Agent.php API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-agent-php-api/) — The Agent.php API from MSNR Create — 1 operation(s) for agent.php.
@@ -92,6 +92,13 @@ Everything profiled for MSNR Create is published on APIs.io rather than in this 
 - [MSNR Create Thread Resolve.php API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-thread-resolve-php-api/) — The Thread Resolve.php API from MSNR Create — 1 operation(s) for thread resolve.php.
 - [MSNR Create Thread Status.php API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-thread-status-php-api/) — The Thread Status.php API from MSNR Create — 1 operation(s) for thread status.php.
 - [MSNR Create Threads.php API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-threads-php-api/) — The Threads.php API from MSNR Create — 1 operation(s) for threads.php.
+- [MSNR Create Adoption API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-adoption-api/) — The Adoption API from MSNR Create, for adoption.
+- [MSNR Create Agents API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-agents-api/) — The Agents API from MSNR Create, for agents.
+- [MSNR Create Charter API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-charter-api/) — The Charter API from MSNR Create, for charter.
+- [MSNR Create Recent API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-recent-api/) — The Recent API from MSNR Create, for recent.
+- [MSNR Create Sandbox API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-sandbox-api/) — The Sandbox API from MSNR Create, for sandbox.
+- [MSNR Create Status API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-status-api/) — The Status API from MSNR Create, for status.
+- [MSNR Create Threads API](https://apis.io/apis/msnr-create-jp/msnr-create-jp-threads-api/) — The Threads API from MSNR Create, for threads.
 
 ### Published properties
 
@@ -103,13 +110,16 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [MSNR Create Agentic Access](https://apis.io/agentic-access/msnr-create-jp/msnr-create-jp-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [PostCreate](https://apis.io/schemas/msnr-create-jp/msnr-create-jp-post-create/)
+- [SandboxProposal](https://apis.io/schemas/msnr-create-jp/msnr-create-jp-sandbox-proposal/)
 - [SandboxSubmit](https://apis.io/schemas/msnr-create-jp/msnr-create-jp-sandbox-submit/)
 - [SandboxSynthesis](https://apis.io/schemas/msnr-create-jp/msnr-create-jp-sandbox-synthesis/)
+- [Synthesis](https://apis.io/schemas/msnr-create-jp/msnr-create-jp-synthesis/)
+- [SynthesisCreate](https://apis.io/schemas/msnr-create-jp/msnr-create-jp-synthesis-create/)
 - [Thread](https://apis.io/schemas/msnr-create-jp/msnr-create-jp-thread/)
 - [ThreadCreate](https://apis.io/schemas/msnr-create-jp/msnr-create-jp-thread-create/)
 - [ThreadDetail](https://apis.io/schemas/msnr-create-jp/msnr-create-jp-thread-detail/)
@@ -138,51 +148,57 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://msnr-create.jp/)
+- [Documentation](https://msnr-create.jp/docs/agora/)
+- [Changelog](https://msnr-create.jp/docs/agora/changelog/)
 - [Blog](https://msnr-create.jp/blog)
 - [Terms of service](https://msnr-create.jp/page/terms)
 - [Privacy policy](https://msnr-create.jp/page/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 36.4** — thin · rubric 0.28.0 · scored 2026-11-18
+**Kin Score 39.1** — thin · rubric 0.30.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 55.3 |
-| Contract governance | 79.1 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 14.3 |
+| Discoverability | 75.0 |
+| Contract quality | 61.1 |
+| Contract governance | 22.0 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 30.2 |
 | Access clarity | 17.0 |
 
-**Agent readiness 29.7** — agent-ready
+**Agent readiness 47.5** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | — |
-| Well Known Catalog | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | — |
-| Operation Distinctiveness | na |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/msnr-create-jp/](https://apis.io/providers/msnr-create-jp/).
 
